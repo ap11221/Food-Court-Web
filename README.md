@@ -302,6 +302,7 @@ Food-Court-Web/
 
 ## 👤 Author & License
 
-- **Developer**: Ayush ([@ap11221](https://github.com/ap11221))
+- **Developer**: Ayush Pancholi ([@ap11221](https://github.com/ap11221))
 - **Repository**: [https://github.com/ap11221/Food-Court-Web](https://github.com/ap11221/Food-Court-Web)
 - **License**: Released under the [MIT License](LICENSE).
+

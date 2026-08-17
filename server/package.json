@@ -7,7 +7,7 @@
     "start": "node index.js",
     "dev": "nodemon index.js"
   },
-  "author": "Ayush (ap11221)",
+  "author": "Ayush Pancholi (ap11221)",
   "license": "MIT",
   "dependencies": {
     "bcryptjs": "^2.4.3",
