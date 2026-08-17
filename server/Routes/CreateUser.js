@@ -6,9 +6,14 @@ const { body, validationResult } = require('express-validator');
 //for password Hashing
 const bcrypt=require("bcryptjs");
 
-//for auth token
-const jwt=require("jsonwebtoken");
-const jwtSecret="SHIVANSHYahaKuchBhiLikhLoBassBadaHoJisseSecureRhe"
+// Auth token generation
+const jwt = require("jsonwebtoken");
+try {
+  require("dotenv").config();
+} catch (e) {}
+
+const jwtSecret = process.env.JWT_SECRET || "FoodCourtSecureJwtSecretKey_2026_ProductionSecret";
+
 
 router.post("/createuser",
     body('email').isEmail(),

@@ -1,17 +1,18 @@
 {
-  "name": "backend",
+  "name": "food-court-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Backend REST API server for Food Court Web",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start":"nodemon index.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
-  "author": "",
-  "license": "ISC",
+  "author": "Ayush (ap11221)",
+  "license": "MIT",
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
     "ejs": "^3.1.9",
     "express": "^4.18.2",
     "express-validator": "^7.0.1",
@@ -21,3 +22,4 @@
     "path": "^0.12.7"
   }
 }
+

@@ -1,12 +1,30 @@
 {
-  "name": "foodcourtmern",
+  "name": "food-court-mern",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Full-Stack MERN Food Court Ordering & Cafeteria Management Platform",
+  "main": "server/index.js",
   "scripts": {
-    
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server/index.js ",
-    "build": "cd server && npm install && cd ../client && npm install && npm run build"
+    "start": "node server/index.js",
+    "server": "nodemon server/index.js",
+    "client": "npm start --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix client"
+  },
+  "keywords": [
+    "mern-stack",
+    "react",
+    "node",
+    "express",
+    "mongodb",
+    "jwt-authentication",
+    "food-court",
+    "ecommerce"
+  ],
+  "author": "Ayush (ap11221)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ap11221/Food-Court-Web.git"
   }
 }
+
