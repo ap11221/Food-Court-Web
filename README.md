@@ -1,66 +1,67 @@
-# 🍽️ Food Court (MealMate) — Full-Stack MERN Application
-
-[![React](https://img.shields.io/badge/React-18.2.0-61DAFB?logo=react&logoColor=black)](https://reactjs.org/)
-[![Node.js](https://img.shields.io/badge/Node.js-18.x-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Express.js](https://img.shields.io/badge/Express.js-4.18.2-000000?logo=express&logoColor=white)](https://expressjs.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![JWT](https://img.shields.io/badge/JWT-Secure_Auth-000000?logo=jsonwebtokens&logoColor=white)](https://jwt.io/)
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+# Food Court (MealMate) - MERN Stack Web Project
 
 A scalable, responsive Full-Stack MERN (MongoDB, Express.js, React.js, Node.js) Food Ordering and Cafeteria Management web application. Designed to digitize and streamline food court operations, offering real-time menu browsing, dynamic portion selection, seamless cart synchronization, authenticated checkout, and transactional order history tracking.
 
 ---
 
-## ✨ Features
+## 📌 Features
 
-- **User Authentication & Authorization**: Secure user registration and login powered by **JSON Web Tokens (JWT)** and **Bcrypt** password hashing.
-- **Interactive Food Catalog**: Browse categorized dishes with real-time search filtering and responsive card layouts.
-- **Portion & Price Customization**: Select portion sizes (Half / Full / Regular) with dynamic real-time price recalculations.
-- **Stateful Shopping Cart**: Context-driven shopping cart state (`useReducer` + `useContext`) enabling atomic additions, quantity adjustments, and deletions.
-- **Modal-Driven UI**: Dedicated React Portals for seamless cart inspection and checkout overlays without layout clipping.
-- **Transactional Order History**: Real-time order placement with persistent audit logs linked directly to authenticated user accounts.
-- **Responsive Layout**: Clean design optimized across mobile, tablet, and desktop devices using Bootstrap 5 and Material-UI components.
+- **User Authentication**: Simple signup and login system using JWT and password hashing (Bcrypt).
+- **Food Menu & Search**: Browse food items by category (Biryani, Pizza, Starters) with a live search bar.
+- **Portion & Price Selection**: Choose quantity and portion size (Half / Full) with automatic price calculation.
+- **Cart Management**: Add items to cart, view total amount, and remove or update items.
+- **Order Placement**: Place orders and view past order history under your account.
+- **Responsive UI**: Clean design built using React and Bootstrap that works on both mobile and desktop.
 
 ---
 
-## 🏗️ System Architecture
+## 🏗️ Architecture & How It Works
 
-```mermaid
-graph TD
-    Client[React 18 Single Page Application]
-    
-    subgraph Frontend [Client Architecture]
-        UI[Bootstrap 5 + MUI Components]
-        State[Cart Context & Reducer Store]
-        Portals[React Portals - Modals]
-    end
-    
-    subgraph Backend [REST API Layer]
-        ExpressApp[Express.js Server]
-        AuthMid[Bcrypt / express-validator]
-        JWTMid[JWT Token Middleware]
-        Cache[(In-Memory Catalog Cache)]
-    end
-    
-    subgraph Database [Persistence Layer]
-        MongoDB[(MongoDB Atlas)]
-    end
+1. **Frontend (React.js)**: User interface where users can browse items, manage cart, and place orders.
+2. **Backend (Node.js & Express.js)**: REST API server handling user login/signup, food data, and order requests.
+3. **Database (MongoDB)**: Stores user account details, food menu items, and order history.
 
-    Client --> UI
-    UI <--> State
-    UI <--> Portals
-    UI <== REST API (JSON) ==> ExpressApp
-    ExpressApp --> AuthMid
-    AuthMid --> JWTMid
-    ExpressApp --> Cache
-    ExpressApp <== Mongoose ODM ==> MongoDB
+```text
+[ React Frontend ]  <--->  [ Express / Node.js Backend ]  <--->  [ MongoDB Database ]
 ```
 
 ---
 
-## 👤 Author & License
+## 💻 Tech Stack
 
-- **Developer**: Ayush Pancholi ([@ap11221](https://github.com/ap11221))
-- **Repository**: [https://github.com/ap11221/Food-Court-Web](https://github.com/ap11221/Food-Court-Web)
-- **License**: Released under the [MIT License](LICENSE).
+- **Frontend**: React.js, Bootstrap, HTML5, CSS3, JavaScript
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB (Mongoose)
+- **Authentication**: JWT (JSON Web Tokens), Bcryptjs
+
+---
+
+## 🚀 How to Run Locally
+
+1. **Clone the repo**:
+   ```bash
+   git clone https://github.com/ap11221/Food-Court-Web.git
+   cd Food-Court-Web
+   ```
+
+2. **Start Backend**:
+   ```bash
+   cd server
+   npm install
+   npm start
+   ```
+
+3. **Start Frontend**:
+   ```bash
+   cd ../client
+   npm install
+   npm start
+   ```
+
+---
+
+## 👤 Author
+
+- **Ayush Pancholi**
+- B.Tech (Information Technology)
+- GitHub: [@ap11221](https://github.com/ap11221)
